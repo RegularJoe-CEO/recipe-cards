@@ -1,0 +1,204 @@
+{
+  "id": "f4a3f48d-863e-4e71-9986-e719644c33d5",
+  "title": "Spicy Pumpkin Bisque",
+  "ingredients": [
+    {
+      "id": "8a645964",
+      "name": "Jarrahdale pumpkins",
+      "quantity": {
+        "amount": null,
+        "unit": "",
+        "raw": "",
+        "note": ""
+      },
+      "is_protein": false,
+      "group": ""
+    },
+    {
+      "id": "b09d49bb",
+      "name": "spicy olive oil",
+      "quantity": {
+        "amount": null,
+        "unit": "",
+        "raw": "",
+        "note": ""
+      },
+      "is_protein": false,
+      "group": ""
+    },
+    {
+      "id": "df377693",
+      "name": "salt",
+      "quantity": {
+        "amount": null,
+        "unit": "",
+        "raw": "",
+        "note": ""
+      },
+      "is_protein": false,
+      "group": ""
+    },
+    {
+      "id": "81e7902b",
+      "name": "pepper",
+      "quantity": {
+        "amount": null,
+        "unit": "",
+        "raw": "",
+        "note": ""
+      },
+      "is_protein": false,
+      "group": ""
+    },
+    {
+      "id": "421471b5",
+      "name": "chicken stock",
+      "quantity": {
+        "amount": null,
+        "unit": "",
+        "raw": "",
+        "note": ""
+      },
+      "is_protein": false,
+      "group": ""
+    },
+    {
+      "id": "3d0edede",
+      "name": "heavy cream",
+      "quantity": {
+        "amount": null,
+        "unit": "",
+        "raw": "",
+        "note": "about 1/3 cup, adjust to taste"
+      },
+      "is_protein": false,
+      "group": ""
+    }
+  ],
+  "steps": [
+    {
+      "action": "wash",
+      "detail": "Wash the pumpkin.",
+      "ingredient_ids": [
+        "8a645964"
+      ],
+      "consumes_steps": [],
+      "is_header": false,
+      "duration": ""
+    },
+    {
+      "action": "cut &\nseed",
+      "detail": "Cut into wedges and remove seeds and pulp; leave the tough outer skin on.",
+      "ingredient_ids": [
+        "8a645964"
+      ],
+      "consumes_steps": [
+        0
+      ],
+      "is_header": false,
+      "duration": ""
+    },
+    {
+      "action": "coat",
+      "detail": "Coat with spicy olive oil, salt, and pepper.",
+      "ingredient_ids": [
+        "8a645964",
+        "b09d49bb",
+        "df377693",
+        "81e7902b"
+      ],
+      "consumes_steps": [
+        1
+      ],
+      "is_header": false,
+      "duration": ""
+    },
+    {
+      "action": "roast\n400°F\n40 min",
+      "detail": "Roast at 400°F for 40 minutes.",
+      "ingredient_ids": [
+        "8a645964",
+        "b09d49bb",
+        "df377693",
+        "81e7902b"
+      ],
+      "consumes_steps": [
+        2
+      ],
+      "is_header": false,
+      "duration": ""
+    },
+    {
+      "action": "peel",
+      "detail": "Remove from oven and peel off the skin.",
+      "ingredient_ids": [
+        "8a645964"
+      ],
+      "consumes_steps": [
+        3
+      ],
+      "is_header": false,
+      "duration": ""
+    },
+    {
+      "action": "mash",
+      "detail": "Smash or puree the flesh (fork or immersion blender).",
+      "ingredient_ids": [
+        "8a645964"
+      ],
+      "consumes_steps": [
+        4
+      ],
+      "is_header": false,
+      "duration": ""
+    },
+    {
+      "action": "add\nstock\n&\nblend",
+      "detail": "Transfer to a large sauce pot, add chicken stock, and blend until smooth.",
+      "ingredient_ids": [
+        "8a645964",
+        "421471b5"
+      ],
+      "consumes_steps": [
+        5
+      ],
+      "is_header": false,
+      "duration": ""
+    },
+    {
+      "action": "simmer",
+      "detail": "Simmer until everything comes together.",
+      "ingredient_ids": [
+        "8a645964",
+        "421471b5"
+      ],
+      "consumes_steps": [
+        6
+      ],
+      "is_header": false,
+      "duration": ""
+    },
+    {
+      "action": "stir in\ncream",
+      "detail": "At the very end, stir in about 1/3 cup cream, adjusting to taste along with the chicken stock.",
+      "ingredient_ids": [
+        "8a645964",
+        "421471b5",
+        "3d0edede"
+      ],
+      "consumes_steps": [
+        7
+      ],
+      "is_header": false,
+      "duration": ""
+    }
+  ],
+  "servings": null,
+  "source": "Compliments of the Jacksboro Pumpkin Patch",
+  "notes": "",
+  "scale_factor": 1.0,
+  "created_at": "2026-12-08T23:39:30.607828+00:00",
+  "original_protein": null,
+  "substituted_protein": null,
+  "credit": "Compliments of the Jacksboro Pumpkin Patch"
+}
