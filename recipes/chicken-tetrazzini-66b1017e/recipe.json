@@ -1,0 +1,298 @@
+{
+  "id": "66b1017e-b2ff-4bb3-a799-cf18c804fa49",
+  "title": "Chicken Tetrazzini",
+  "ingredients": [
+    {
+      "id": "v3rm1c3l",
+      "name": "vermicelli, cooked and drained",
+      "quantity": {
+        "amount": 0.5,
+        "unit": "lb",
+        "raw": "1/2",
+        "note": ""
+      },
+      "is_protein": false,
+      "group": ""
+    },
+    {
+      "id": "mushr00m",
+      "name": "mushrooms",
+      "quantity": {
+        "amount": 0.5,
+        "unit": "lb",
+        "raw": "1/2",
+        "note": ""
+      },
+      "is_protein": false,
+      "group": ""
+    },
+    {
+      "id": "butt3r01",
+      "name": "butter",
+      "quantity": {
+        "amount": 6.0,
+        "unit": "tbsp",
+        "raw": "6",
+        "note": "divided"
+      },
+      "is_protein": false,
+      "group": ""
+    },
+    {
+      "id": "fl0ur001",
+      "name": "all-purpose flour",
+      "quantity": {
+        "amount": 2.0,
+        "unit": "tbsp",
+        "raw": "2",
+        "note": ""
+      },
+      "is_protein": false,
+      "group": ""
+    },
+    {
+      "id": "br0th001",
+      "name": "chicken broth",
+      "quantity": {
+        "amount": 2.0,
+        "unit": "cups",
+        "raw": "2",
+        "note": ""
+      },
+      "is_protein": false,
+      "group": ""
+    },
+    {
+      "id": "saltpep1",
+      "name": "Salt and pepper",
+      "quantity": {
+        "amount": null,
+        "unit": "",
+        "raw": "",
+        "note": "to taste"
+      },
+      "is_protein": false,
+      "group": ""
+    },
+    {
+      "id": "nutm3g01",
+      "name": "Nutmeg",
+      "quantity": {
+        "amount": null,
+        "unit": "",
+        "raw": "",
+        "note": "to taste"
+      },
+      "is_protein": false,
+      "group": ""
+    },
+    {
+      "id": "cr3am001",
+      "name": "heavy cream",
+      "quantity": {
+        "amount": 1.0,
+        "unit": "cup",
+        "raw": "1",
+        "note": ""
+      },
+      "is_protein": false,
+      "group": ""
+    },
+    {
+      "id": "sh3rry01",
+      "name": "dry sherry",
+      "quantity": {
+        "amount": 3.0,
+        "unit": "tbsp",
+        "raw": "3",
+        "note": ""
+      },
+      "is_protein": false,
+      "group": ""
+    },
+    {
+      "id": "ch1ck3n1",
+      "name": "cubed cooked chicken",
+      "quantity": {
+        "amount": 4.5,
+        "unit": "cups",
+        "raw": "4 to 5",
+        "note": ""
+      },
+      "is_protein": false,
+      "group": ""
+    },
+    {
+      "id": "0l1v3s01",
+      "name": "sliced black olives",
+      "quantity": {
+        "amount": 0.5,
+        "unit": "cup",
+        "raw": "1/2",
+        "note": ""
+      },
+      "is_protein": false,
+      "group": ""
+    },
+    {
+      "id": "parm3s4n",
+      "name": "grated Parmesan cheese",
+      "quantity": {
+        "amount": 0.5,
+        "unit": "cup",
+        "raw": "1/2",
+        "note": ""
+      },
+      "is_protein": false,
+      "group": ""
+    }
+  ],
+  "steps": [
+    {
+      "action": "preheat",
+      "detail": "Preheat oven to 350 degrees.",
+      "ingredient_ids": [],
+      "consumes_steps": [],
+      "is_header": true,
+      "duration": ""
+    },
+    {
+      "action": "cook",
+      "detail": "Cook vermicelli, drain, and set aside.",
+      "ingredient_ids": [
+        "v3rm1c3l"
+      ],
+      "consumes_steps": [],
+      "is_header": false,
+      "duration": ""
+    },
+    {
+      "action": "sauté",
+      "detail": "Saute mushrooms in 3 tablespoons butter, and set aside.",
+      "ingredient_ids": [
+        "mushr00m",
+        "butt3r01"
+      ],
+      "consumes_steps": [],
+      "is_header": false,
+      "duration": ""
+    },
+    {
+      "action": "melt",
+      "detail": "In a saucepan, melt 3 tablespoons butter and blend in flour.",
+      "ingredient_ids": [
+        "butt3r01",
+        "fl0ur001"
+      ],
+      "consumes_steps": [],
+      "is_header": false,
+      "duration": ""
+    },
+    {
+      "action": "add broth",
+      "detail": "Gradually add broth, stirring constantly, until mixture is thickened.",
+      "ingredient_ids": [
+        "br0th001"
+      ],
+      "consumes_steps": [
+        3
+      ],
+      "is_header": false,
+      "duration": ""
+    },
+    {
+      "action": "add cream & sherry",
+      "detail": "Add salt, pepper, nutmeg, cream, and sherry, stirring and cooking 10 minutes.",
+      "ingredient_ids": [
+        "saltpep1",
+        "nutm3g01",
+        "cr3am001",
+        "sh3rry01"
+      ],
+      "consumes_steps": [
+        4
+      ],
+      "is_header": false,
+      "duration": "10 minutes"
+    },
+    {
+      "action": "mix with pasta",
+      "detail": "Mix one-half sauce with mushrooms and vermicelli.",
+      "ingredient_ids": [
+        "v3rm1c3l",
+        "mushr00m"
+      ],
+      "consumes_steps": [
+        1,
+        2,
+        5
+      ],
+      "is_header": false,
+      "duration": ""
+    },
+    {
+      "action": "pour in casserole",
+      "detail": "Pour into a buttered 3-quart casserole.",
+      "ingredient_ids": [],
+      "consumes_steps": [
+        6
+      ],
+      "is_header": false,
+      "duration": ""
+    },
+    {
+      "action": "mix with chicken",
+      "detail": "Mix remaining sauce with chicken and olives.",
+      "ingredient_ids": [
+        "ch1ck3n1",
+        "0l1v3s01"
+      ],
+      "consumes_steps": [
+        5
+      ],
+      "is_header": false,
+      "duration": ""
+    },
+    {
+      "action": "pour over pasta",
+      "detail": "Pour over pasta mixture.",
+      "ingredient_ids": [],
+      "consumes_steps": [
+        7,
+        8
+      ],
+      "is_header": false,
+      "duration": ""
+    },
+    {
+      "action": "sprinkle cheese",
+      "detail": "Sprinkle cheese over the top.",
+      "ingredient_ids": [
+        "parm3s4n"
+      ],
+      "consumes_steps": [
+        9
+      ],
+      "is_header": false,
+      "duration": ""
+    },
+    {
+      "action": "bake",
+      "detail": "Bake 15 to 20 minutes until top is lightly browned.",
+      "ingredient_ids": [],
+      "consumes_steps": [
+        10
+      ],
+      "is_header": false,
+      "duration": "15 to 20 minutes"
+    }
+  ],
+  "servings": "8 - 10",
+  "source": "From Atlanta Cooknotes",
+  "notes": "",
+  "scale_factor": 1.0,
+  "created_at": "2026-12-16T16:31:27.200434+00:00",
+  "original_protein": null,
+  "substituted_protein": null,
+  "credit": "From Atlanta Cooknotes"
+}
