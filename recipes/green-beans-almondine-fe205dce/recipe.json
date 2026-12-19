@@ -1,0 +1,213 @@
+{
+  "id": "fe205dce-3db9-483d-a41e-807d65741028",
+  "title": "Green Beans Almondine",
+  "ingredients": [
+    {
+      "id": "gb01",
+      "name": "French green beans (haricot verts, trimmed)",
+      "quantity": {
+        "amount": 1,
+        "unit": "lb (16 oz)",
+        "raw": "1",
+        "note": ""
+      },
+      "is_protein": false,
+      "group": ""
+    },
+    {
+      "id": "bt01",
+      "name": "unsalted butter",
+      "quantity": {
+        "amount": 2,
+        "unit": "tbsp",
+        "raw": "2",
+        "note": ""
+      },
+      "is_protein": false,
+      "group": ""
+    },
+    {
+      "id": "al01",
+      "name": "raw sliced almonds",
+      "quantity": {
+        "amount": null,
+        "unit": "",
+        "raw": "1/4 heaping cup",
+        "note": ""
+      },
+      "is_protein": false,
+      "group": ""
+    },
+    {
+      "id": "sh01",
+      "name": "shallots (finely diced)",
+      "quantity": {
+        "amount": 2,
+        "unit": "medium",
+        "raw": "2",
+        "note": ""
+      },
+      "is_protein": false,
+      "group": ""
+    },
+    {
+      "id": "ga01",
+      "name": "garlic cloves (finely minced)",
+      "quantity": {
+        "amount": 2,
+        "unit": "medium",
+        "raw": "2",
+        "note": ""
+      },
+      "is_protein": false,
+      "group": ""
+    },
+    {
+      "id": "ze01",
+      "name": "zest of one small lemon",
+      "quantity": {
+        "amount": null,
+        "unit": "",
+        "raw": "",
+        "note": ""
+      },
+      "is_protein": false,
+      "group": ""
+    },
+    {
+      "id": "lj01",
+      "name": "freshly squeezed lemon juice",
+      "quantity": {
+        "amount": 2,
+        "unit": "tsp",
+        "raw": "2",
+        "note": ""
+      },
+      "is_protein": false,
+      "group": ""
+    },
+    {
+      "id": "sa01",
+      "name": "kosher salt",
+      "quantity": {
+        "amount": null,
+        "unit": "",
+        "raw": "",
+        "note": "to taste"
+      },
+      "is_protein": false,
+      "group": ""
+    },
+    {
+      "id": "pe01",
+      "name": "freshly ground black pepper",
+      "quantity": {
+        "amount": null,
+        "unit": "",
+        "raw": "",
+        "note": "to taste"
+      },
+      "is_protein": false,
+      "group": ""
+    }
+  ],
+  "steps": [
+    {
+      "action": "boil water",
+      "detail": "Bring a large pot of water to a boil.",
+      "ingredient_ids": [],
+      "consumes_steps": [],
+      "is_header": true,
+      "duration": ""
+    },
+    {
+      "action": "season water",
+      "detail": "Season the water liberally with kosher salt (it should be very salty to taste).",
+      "ingredient_ids": [
+        "sa01"
+      ],
+      "consumes_steps": [],
+      "is_header": true,
+      "duration": ""
+    },
+    {
+      "action": "blanch 4 to 5 min",
+      "detail": "Blanch the green beans for 4 to 5 minutes, stirring occasionally, or until they are crisp-tender and slightly squeaky between your teeth. It is important that the green beans be slightly undercooked as they will be transferred directly to the skillet and will continue cooking during this time.",
+      "ingredient_ids": [
+        "gb01"
+      ],
+      "consumes_steps": [],
+      "is_header": false,
+      "duration": "4 to 5 minutes"
+    },
+    {
+      "action": "melt",
+      "detail": "Meanwhile, in a large skillet, melt the butter over medium-low heat until lightly bubbling.",
+      "ingredient_ids": [
+        "bt01"
+      ],
+      "consumes_steps": [],
+      "is_header": false,
+      "duration": ""
+    },
+    {
+      "action": "sauté 2 to 3 min",
+      "detail": "Sauté the sliced almonds in the butter, stirring frequently, for 2 to 3 minutes or until they are starting to turn golden brown.",
+      "ingredient_ids": [
+        "al01"
+      ],
+      "consumes_steps": [
+        2
+      ],
+      "is_header": false,
+      "duration": "2 to 3 minutes"
+    },
+    {
+      "action": "add shallots & garlic",
+      "detail": "Sauté the chopped shallots and garlic over low heat (reduce the heat to low first) for an additional 1 to 2 minutes, stirring frequently, until fragrant and lightly caramelized.",
+      "ingredient_ids": [
+        "sh01",
+        "ga01"
+      ],
+      "consumes_steps": [
+        3
+      ],
+      "is_header": false,
+      "duration": "1 to 2 minutes"
+    },
+    {
+      "action": "add beans",
+      "detail": "Toss the blanched green beans with the almond mixture: using a large slotted spoon, tongs, or kitchen spider, transfer them from the boiling water directly to the skillet, and sauté briefly, tossing gently, until evenly combined and the green beans are tender. Add the lemon zest and lemon juice, toss once again, and season to taste with salt and freshly ground pepper.",
+      "ingredient_ids": [
+        "gb01",
+        "ze01",
+        "lj01",
+        "sa01",
+        "pe01"
+      ],
+      "consumes_steps": [
+        1,
+        4
+      ],
+      "is_header": false,
+      "duration": ""
+    },
+    {
+      "action": "serve",
+      "detail": "Serve immediately.",
+      "ingredient_ids": [],
+      "consumes_steps": [
+        6
+      ],
+      "is_header": false,
+      "duration": ""
+    }
+  ],
+  "servings": "4",
+  "source": "https://www.abeautifulplate.com/green-beans-almondine/",
+  "notes": "Make ahead: Blanch the green beans as directed, reducing the cook time by an additional minute or so, then transfer them to a large ice bath to shock. Once cool, drain and spread them in a thin, even layer on a towel-lined baking sheet to soak up any excess water. Refrigerate in an airtight container or large Ziploc bag for up to 2 to 3 days. Just before serving, prepare the almond mixture as directed, add the par-boiled green beans, and continue sautéing over low heat until the beans are heated through completely.\n\nCrockpot or slow cooker: Once prepared, the green beans can be transferred to a crockpot or slow cooker and kept warm on the low setting before serving (not personally tested by the author). Watch the cook time so the beans don't overcook, and only use this to keep them warm for a shorter period, not all day.\n\nTip: Salting the cooking water aggressively seasons the green beans inside and out and helps them keep their bright green color.",
+  "scale_factor": 1.0,
+  "created_at": "2026-12-19T21:49:49.602488+00:00",
+  "original_protein": null,
+  "substituted_protein": null
+}
